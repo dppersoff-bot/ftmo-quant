@@ -1,7 +1,7 @@
 # FTMO_Quant - consignes pour Claude
 
 Laboratoire de recherche pour trouver, valider puis automatiser (bot MT5) une stratégie qui passe le challenge FTMO 2-Step.
-Lire `README.md` (organisation et règles de validation) et `docs/journal.md` (tout ce qui a déjà été testé) avant toute recherche.
+Lire `README.md` et `docs/organisation_fr.md` (organisation et règles de validation) et `docs/journal.md` (tout ce qui a déjà été testé) avant toute recherche.
 
 ## L'équipe d'agents (`agents/`)
 
@@ -34,7 +34,7 @@ python research\expNN_xxx.py
 
 ## Le desk (depuis le 30 nov. 2026)
 
-Objectif de Dorian pour ce compte : **passer le challenge vite, sans le faire sauter tout de suite**. Guide complet : `LANCEMENT.md`.
+Objectif de Dorian pour ce compte : **passer le challenge vite, sans le faire sauter tout de suite**. Guide complet : `docs/lancement_fr.md`.
 
 - **Bot live** : `mql5/FTMO_Quant_Desk.mq5` (multi-marches, un seul graphique), strategies decrites dans `InpSlots` ; reglages dans `mql5/FTMO_Quant_Desk_*.set`. Parite verifiee avec le testeur MT5 (287 trades / +36 % contre 293 / +39 % en Python, 2024-2026).
 - **Pipeline** : `python desk\run.py cycle` (tache Windows quotidienne « FTMO_Quant_Desk » a 20:05). Il ne lance JAMAIS MT5 (le lancer demarre les bots attaches) et n'envoie aucun ordre.
