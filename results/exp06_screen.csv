@@ -1,0 +1,241 @@
+cfg,fam,sym,params,tr_n,tr_PF,va_n,va_PF,score
+"pdhl_break|US100.cash|wend_min=120,stop_atr=0.25,target_r=2.0",pdhl_break,US100.cash,"{'wend_min': 120, 'stop_atr': 0.25, 'target_r': 2.0}",273,1.03,180,0.76,0.76
+"pdhl_break|US100.cash|wend_min=120,stop_atr=0.25,target_r=100.0",pdhl_break,US100.cash,"{'wend_min': 120, 'stop_atr': 0.25, 'target_r': 100.0}",273,1.01,180,0.76,0.76
+"pdhl_break|US100.cash|wend_min=120,stop_atr=0.5,target_r=2.0",pdhl_break,US100.cash,"{'wend_min': 120, 'stop_atr': 0.5, 'target_r': 2.0}",273,1.13,180,0.82,0.82
+"pdhl_break|US100.cash|wend_min=120,stop_atr=0.5,target_r=100.0",pdhl_break,US100.cash,"{'wend_min': 120, 'stop_atr': 0.5, 'target_r': 100.0}",273,1.12,180,0.79,0.79
+"pdhl_break|US100.cash|wend_min=330,stop_atr=0.25,target_r=2.0",pdhl_break,US100.cash,"{'wend_min': 330, 'stop_atr': 0.25, 'target_r': 2.0}",362,1.08,234,0.76,0.76
+"pdhl_break|US100.cash|wend_min=330,stop_atr=0.25,target_r=100.0",pdhl_break,US100.cash,"{'wend_min': 330, 'stop_atr': 0.25, 'target_r': 100.0}",362,1.06,234,0.79,0.79
+"pdhl_break|US100.cash|wend_min=330,stop_atr=0.5,target_r=2.0",pdhl_break,US100.cash,"{'wend_min': 330, 'stop_atr': 0.5, 'target_r': 2.0}",362,1.19,234,0.78,0.78
+"pdhl_break|US100.cash|wend_min=330,stop_atr=0.5,target_r=100.0",pdhl_break,US100.cash,"{'wend_min': 330, 'stop_atr': 0.5, 'target_r': 100.0}",362,1.18,234,0.77,0.77
+"pdhl_sweep|US100.cash|wend_min=120,buf_atr=0.02,target_r=2.0",pdhl_sweep,US100.cash,"{'wend_min': 120, 'buf_atr': 0.02, 'target_r': 2.0}",291,0.74,188,0.78,0.74
+"pdhl_sweep|US100.cash|wend_min=120,buf_atr=0.02,target_r=100.0",pdhl_sweep,US100.cash,"{'wend_min': 120, 'buf_atr': 0.02, 'target_r': 100.0}",291,0.88,188,0.47,0.47
+"pdhl_sweep|US100.cash|wend_min=120,buf_atr=0.1,target_r=2.0",pdhl_sweep,US100.cash,"{'wend_min': 120, 'buf_atr': 0.1, 'target_r': 2.0}",291,0.93,188,0.76,0.76
+"pdhl_sweep|US100.cash|wend_min=120,buf_atr=0.1,target_r=100.0",pdhl_sweep,US100.cash,"{'wend_min': 120, 'buf_atr': 0.1, 'target_r': 100.0}",291,0.96,188,0.7,0.7
+"pdhl_sweep|US100.cash|wend_min=330,buf_atr=0.02,target_r=2.0",pdhl_sweep,US100.cash,"{'wend_min': 330, 'buf_atr': 0.02, 'target_r': 2.0}",365,0.74,236,0.77,0.74
+"pdhl_sweep|US100.cash|wend_min=330,buf_atr=0.02,target_r=100.0",pdhl_sweep,US100.cash,"{'wend_min': 330, 'buf_atr': 0.02, 'target_r': 100.0}",365,0.95,236,0.54,0.54
+"pdhl_sweep|US100.cash|wend_min=330,buf_atr=0.1,target_r=2.0",pdhl_sweep,US100.cash,"{'wend_min': 330, 'buf_atr': 0.1, 'target_r': 2.0}",365,0.89,236,0.79,0.79
+"pdhl_sweep|US100.cash|wend_min=330,buf_atr=0.1,target_r=100.0",pdhl_sweep,US100.cash,"{'wend_min': 330, 'buf_atr': 0.1, 'target_r': 100.0}",365,0.93,236,0.74,0.74
+"vwap_pullback|US100.cash|wend_min=120,stop_atr=0.2,target_r=1.5",vwap_pullback,US100.cash,"{'wend_min': 120, 'stop_atr': 0.2, 'target_r': 1.5}",819,0.95,546,1.11,0.95
+"vwap_pullback|US100.cash|wend_min=120,stop_atr=0.2,target_r=3.0",vwap_pullback,US100.cash,"{'wend_min': 120, 'stop_atr': 0.2, 'target_r': 3.0}",819,0.97,546,1.01,0.97
+"vwap_pullback|US100.cash|wend_min=120,stop_atr=0.4,target_r=1.5",vwap_pullback,US100.cash,"{'wend_min': 120, 'stop_atr': 0.4, 'target_r': 1.5}",819,1.04,546,0.97,0.97
+"vwap_pullback|US100.cash|wend_min=120,stop_atr=0.4,target_r=3.0",vwap_pullback,US100.cash,"{'wend_min': 120, 'stop_atr': 0.4, 'target_r': 3.0}",819,1.02,546,1.0,1.0
+"vwap_pullback|US100.cash|wend_min=330,stop_atr=0.2,target_r=1.5",vwap_pullback,US100.cash,"{'wend_min': 330, 'stop_atr': 0.2, 'target_r': 1.5}",1023,1.02,677,1.08,1.02
+"vwap_pullback|US100.cash|wend_min=330,stop_atr=0.2,target_r=3.0",vwap_pullback,US100.cash,"{'wend_min': 330, 'stop_atr': 0.2, 'target_r': 3.0}",1023,1.05,677,0.99,0.99
+"vwap_pullback|US100.cash|wend_min=330,stop_atr=0.4,target_r=1.5",vwap_pullback,US100.cash,"{'wend_min': 330, 'stop_atr': 0.4, 'target_r': 1.5}",1023,1.1,677,0.93,0.93
+"vwap_pullback|US100.cash|wend_min=330,stop_atr=0.4,target_r=3.0",vwap_pullback,US100.cash,"{'wend_min': 330, 'stop_atr': 0.4, 'target_r': 3.0}",1023,1.11,677,0.94,0.94
+"gap|US100.cash|mode=fade,lo=0.05,k=0.5",gap,US100.cash,"{'mode': 'fade', 'lo': 0.05, 'k': 0.5}",286,0.67,181,0.88,0.67
+"gap|US100.cash|mode=fade,lo=0.05,k=1.0",gap,US100.cash,"{'mode': 'fade', 'lo': 0.05, 'k': 1.0}",286,0.79,181,0.92,0.79
+"gap|US100.cash|mode=fade,lo=0.3,k=0.5",gap,US100.cash,"{'mode': 'fade', 'lo': 0.3, 'k': 0.5}",0,0.0,0,0.0,0.0
+"gap|US100.cash|mode=fade,lo=0.3,k=1.0",gap,US100.cash,"{'mode': 'fade', 'lo': 0.3, 'k': 1.0}",0,0.0,0,0.0,0.0
+"gap|US100.cash|mode=go,lo=0.05,k=0.5",gap,US100.cash,"{'mode': 'go', 'lo': 0.05, 'k': 0.5}",286,0.91,181,0.75,0.75
+"gap|US100.cash|mode=go,lo=0.05,k=1.0",gap,US100.cash,"{'mode': 'go', 'lo': 0.05, 'k': 1.0}",286,0.88,181,0.87,0.87
+"gap|US100.cash|mode=go,lo=0.3,k=0.5",gap,US100.cash,"{'mode': 'go', 'lo': 0.3, 'k': 0.5}",0,0.0,0,0.0,0.0
+"gap|US100.cash|mode=go,lo=0.3,k=1.0",gap,US100.cash,"{'mode': 'go', 'lo': 0.3, 'k': 1.0}",0,0.0,0,0.0,0.0
+"range_break|US100.cash|or_min=15,nr_only=True,target_r=2.0",range_break,US100.cash,"{'or_min': 15, 'nr_only': True, 'target_r': 2.0}",140,1.48,72,1.21,1.21
+"range_break|US100.cash|or_min=15,nr_only=True,target_r=100.0",range_break,US100.cash,"{'or_min': 15, 'nr_only': True, 'target_r': 100.0}",140,1.82,72,1.21,1.21
+"range_break|US100.cash|or_min=15,nr_only=False,target_r=2.0",range_break,US100.cash,"{'or_min': 15, 'nr_only': False, 'target_r': 2.0}",895,1.09,585,1.14,1.09
+"range_break|US100.cash|or_min=15,nr_only=False,target_r=100.0",range_break,US100.cash,"{'or_min': 15, 'nr_only': False, 'target_r': 100.0}",895,1.17,585,1.16,1.16
+"range_break|US100.cash|or_min=30,nr_only=True,target_r=2.0",range_break,US100.cash,"{'or_min': 30, 'nr_only': True, 'target_r': 2.0}",127,1.46,59,1.41,1.41
+"range_break|US100.cash|or_min=30,nr_only=True,target_r=100.0",range_break,US100.cash,"{'or_min': 30, 'nr_only': True, 'target_r': 100.0}",127,1.54,59,1.42,1.42
+"range_break|US100.cash|or_min=30,nr_only=False,target_r=2.0",range_break,US100.cash,"{'or_min': 30, 'nr_only': False, 'target_r': 2.0}",794,1.13,527,1.08,1.08
+"range_break|US100.cash|or_min=30,nr_only=False,target_r=100.0",range_break,US100.cash,"{'or_min': 30, 'nr_only': False, 'target_r': 100.0}",794,1.16,527,1.14,1.14
+"overnight|US100.cash|trend=False,stop_atr=1.0",overnight,US100.cash,"{'trend': False, 'stop_atr': 1.0}",592,0.98,385,1.36,0.98
+"overnight|US100.cash|trend=False,stop_atr=2.0",overnight,US100.cash,"{'trend': False, 'stop_atr': 2.0}",592,0.95,385,1.3,0.95
+"overnight|US100.cash|trend=True,stop_atr=1.0",overnight,US100.cash,"{'trend': True, 'stop_atr': 1.0}",300,0.97,289,1.43,0.97
+"overnight|US100.cash|trend=True,stop_atr=2.0",overnight,US100.cash,"{'trend': True, 'stop_atr': 2.0}",300,0.97,289,1.43,0.97
+"last_hour|US100.cash|thr_atr=0.0,stop_atr=0.3",last_hour,US100.cash,"{'thr_atr': 0.0, 'stop_atr': 0.3}",565,0.73,371,0.9,0.73
+"last_hour|US100.cash|thr_atr=0.0,stop_atr=0.6",last_hour,US100.cash,"{'thr_atr': 0.0, 'stop_atr': 0.6}",565,0.71,371,0.92,0.71
+"last_hour|US100.cash|thr_atr=0.1,stop_atr=0.3",last_hour,US100.cash,"{'thr_atr': 0.1, 'stop_atr': 0.3}",452,0.75,294,0.92,0.75
+"last_hour|US100.cash|thr_atr=0.1,stop_atr=0.6",last_hour,US100.cash,"{'thr_atr': 0.1, 'stop_atr': 0.6}",452,0.72,294,0.95,0.72
+"donchian|US100.cash|n=20,long_only=True,hold_days=5",donchian,US100.cash,"{'n': 20, 'long_only': True, 'hold_days': 5}",99,2.02,85,1.03,1.03
+"donchian|US100.cash|n=20,long_only=True,hold_days=15",donchian,US100.cash,"{'n': 20, 'long_only': True, 'hold_days': 15}",99,2.26,85,1.37,1.37
+"donchian|US100.cash|n=20,long_only=False,hold_days=5",donchian,US100.cash,"{'n': 20, 'long_only': False, 'hold_days': 5}",171,1.38,111,0.92,0.92
+"donchian|US100.cash|n=20,long_only=False,hold_days=15",donchian,US100.cash,"{'n': 20, 'long_only': False, 'hold_days': 15}",171,1.44,111,1.01,1.01
+"donchian|US100.cash|n=55,long_only=True,hold_days=5",donchian,US100.cash,"{'n': 55, 'long_only': True, 'hold_days': 5}",57,1.89,70,0.97,0.0
+"donchian|US100.cash|n=55,long_only=True,hold_days=15",donchian,US100.cash,"{'n': 55, 'long_only': True, 'hold_days': 15}",57,2.39,70,1.29,0.0
+"donchian|US100.cash|n=55,long_only=False,hold_days=5",donchian,US100.cash,"{'n': 55, 'long_only': False, 'hold_days': 5}",98,1.22,83,0.94,0.94
+"donchian|US100.cash|n=55,long_only=False,hold_days=15",donchian,US100.cash,"{'n': 55, 'long_only': False, 'hold_days': 15}",98,1.35,83,1.13,1.13
+fvg|US100.cash|bias=vwap,fvg,US100.cash,{'bias': 'vwap'},423,1.24,247,1.14,1.14
+fvg|US100.cash|bias=none,fvg,US100.cash,{'bias': 'none'},449,1.16,266,1.04,1.04
+orb5|US100.cash|,orb5,US100.cash,{},590,1.02,384,1.03,1.02
+noise|US100.cash|,noise,US100.cash,{},501,1.26,293,1.38,1.26
+mr|US100.cash|,mr,US100.cash,{},19,2.71,26,1.23,0.0
+"pdhl_break|US500.cash|wend_min=120,stop_atr=0.25,target_r=2.0",pdhl_break,US500.cash,"{'wend_min': 120, 'stop_atr': 0.25, 'target_r': 2.0}",235,0.84,165,0.72,0.72
+"pdhl_break|US500.cash|wend_min=120,stop_atr=0.25,target_r=100.0",pdhl_break,US500.cash,"{'wend_min': 120, 'stop_atr': 0.25, 'target_r': 100.0}",235,0.96,165,0.83,0.83
+"pdhl_break|US500.cash|wend_min=120,stop_atr=0.5,target_r=2.0",pdhl_break,US500.cash,"{'wend_min': 120, 'stop_atr': 0.5, 'target_r': 2.0}",235,0.96,165,0.86,0.86
+"pdhl_break|US500.cash|wend_min=120,stop_atr=0.5,target_r=100.0",pdhl_break,US500.cash,"{'wend_min': 120, 'stop_atr': 0.5, 'target_r': 100.0}",235,0.95,165,0.85,0.85
+"pdhl_break|US500.cash|wend_min=330,stop_atr=0.25,target_r=2.0",pdhl_break,US500.cash,"{'wend_min': 330, 'stop_atr': 0.25, 'target_r': 2.0}",337,0.93,236,0.69,0.69
+"pdhl_break|US500.cash|wend_min=330,stop_atr=0.25,target_r=100.0",pdhl_break,US500.cash,"{'wend_min': 330, 'stop_atr': 0.25, 'target_r': 100.0}",337,1.02,236,0.84,0.84
+"pdhl_break|US500.cash|wend_min=330,stop_atr=0.5,target_r=2.0",pdhl_break,US500.cash,"{'wend_min': 330, 'stop_atr': 0.5, 'target_r': 2.0}",337,1.11,236,0.82,0.82
+"pdhl_break|US500.cash|wend_min=330,stop_atr=0.5,target_r=100.0",pdhl_break,US500.cash,"{'wend_min': 330, 'stop_atr': 0.5, 'target_r': 100.0}",337,1.09,236,0.86,0.86
+"pdhl_sweep|US500.cash|wend_min=120,buf_atr=0.02,target_r=2.0",pdhl_sweep,US500.cash,"{'wend_min': 120, 'buf_atr': 0.02, 'target_r': 2.0}",245,0.78,166,0.66,0.66
+"pdhl_sweep|US500.cash|wend_min=120,buf_atr=0.02,target_r=100.0",pdhl_sweep,US500.cash,"{'wend_min': 120, 'buf_atr': 0.02, 'target_r': 100.0}",245,0.77,166,0.48,0.48
+"pdhl_sweep|US500.cash|wend_min=120,buf_atr=0.1,target_r=2.0",pdhl_sweep,US500.cash,"{'wend_min': 120, 'buf_atr': 0.1, 'target_r': 2.0}",245,0.75,166,0.71,0.71
+"pdhl_sweep|US500.cash|wend_min=120,buf_atr=0.1,target_r=100.0",pdhl_sweep,US500.cash,"{'wend_min': 120, 'buf_atr': 0.1, 'target_r': 100.0}",245,0.77,166,0.6,0.6
+"pdhl_sweep|US500.cash|wend_min=330,buf_atr=0.02,target_r=2.0",pdhl_sweep,US500.cash,"{'wend_min': 330, 'buf_atr': 0.02, 'target_r': 2.0}",337,0.78,234,0.69,0.69
+"pdhl_sweep|US500.cash|wend_min=330,buf_atr=0.02,target_r=100.0",pdhl_sweep,US500.cash,"{'wend_min': 330, 'buf_atr': 0.02, 'target_r': 100.0}",337,0.77,234,0.58,0.58
+"pdhl_sweep|US500.cash|wend_min=330,buf_atr=0.1,target_r=2.0",pdhl_sweep,US500.cash,"{'wend_min': 330, 'buf_atr': 0.1, 'target_r': 2.0}",337,0.75,234,0.83,0.75
+"pdhl_sweep|US500.cash|wend_min=330,buf_atr=0.1,target_r=100.0",pdhl_sweep,US500.cash,"{'wend_min': 330, 'buf_atr': 0.1, 'target_r': 100.0}",337,0.74,234,0.73,0.73
+"vwap_pullback|US500.cash|wend_min=120,stop_atr=0.2,target_r=1.5",vwap_pullback,US500.cash,"{'wend_min': 120, 'stop_atr': 0.2, 'target_r': 1.5}",761,0.9,511,0.93,0.9
+"vwap_pullback|US500.cash|wend_min=120,stop_atr=0.2,target_r=3.0",vwap_pullback,US500.cash,"{'wend_min': 120, 'stop_atr': 0.2, 'target_r': 3.0}",761,0.96,511,0.83,0.83
+"vwap_pullback|US500.cash|wend_min=120,stop_atr=0.4,target_r=1.5",vwap_pullback,US500.cash,"{'wend_min': 120, 'stop_atr': 0.4, 'target_r': 1.5}",761,1.01,511,0.82,0.82
+"vwap_pullback|US500.cash|wend_min=120,stop_atr=0.4,target_r=3.0",vwap_pullback,US500.cash,"{'wend_min': 120, 'stop_atr': 0.4, 'target_r': 3.0}",761,1.01,511,0.82,0.82
+"vwap_pullback|US500.cash|wend_min=330,stop_atr=0.2,target_r=1.5",vwap_pullback,US500.cash,"{'wend_min': 330, 'stop_atr': 0.2, 'target_r': 1.5}",932,0.91,658,0.94,0.91
+"vwap_pullback|US500.cash|wend_min=330,stop_atr=0.2,target_r=3.0",vwap_pullback,US500.cash,"{'wend_min': 330, 'stop_atr': 0.2, 'target_r': 3.0}",932,0.96,658,0.85,0.85
+"vwap_pullback|US500.cash|wend_min=330,stop_atr=0.4,target_r=1.5",vwap_pullback,US500.cash,"{'wend_min': 330, 'stop_atr': 0.4, 'target_r': 1.5}",932,1.01,658,0.8,0.8
+"vwap_pullback|US500.cash|wend_min=330,stop_atr=0.4,target_r=3.0",vwap_pullback,US500.cash,"{'wend_min': 330, 'stop_atr': 0.4, 'target_r': 3.0}",932,1.03,658,0.81,0.81
+"gap|US500.cash|mode=fade,lo=0.05,k=0.5",gap,US500.cash,"{'mode': 'fade', 'lo': 0.05, 'k': 0.5}",253,0.92,164,0.73,0.73
+"gap|US500.cash|mode=fade,lo=0.05,k=1.0",gap,US500.cash,"{'mode': 'fade', 'lo': 0.05, 'k': 1.0}",253,0.88,164,0.84,0.84
+"gap|US500.cash|mode=fade,lo=0.3,k=0.5",gap,US500.cash,"{'mode': 'fade', 'lo': 0.3, 'k': 0.5}",0,0.0,0,0.0,0.0
+"gap|US500.cash|mode=fade,lo=0.3,k=1.0",gap,US500.cash,"{'mode': 'fade', 'lo': 0.3, 'k': 1.0}",0,0.0,0,0.0,0.0
+"gap|US500.cash|mode=go,lo=0.05,k=0.5",gap,US500.cash,"{'mode': 'go', 'lo': 0.05, 'k': 0.5}",253,0.8,164,0.78,0.78
+"gap|US500.cash|mode=go,lo=0.05,k=1.0",gap,US500.cash,"{'mode': 'go', 'lo': 0.05, 'k': 1.0}",253,0.8,164,0.7,0.7
+"gap|US500.cash|mode=go,lo=0.3,k=0.5",gap,US500.cash,"{'mode': 'go', 'lo': 0.3, 'k': 0.5}",0,0.0,0,0.0,0.0
+"gap|US500.cash|mode=go,lo=0.3,k=1.0",gap,US500.cash,"{'mode': 'go', 'lo': 0.3, 'k': 1.0}",0,0.0,0,0.0,0.0
+"range_break|US500.cash|or_min=15,nr_only=True,target_r=2.0",range_break,US500.cash,"{'or_min': 15, 'nr_only': True, 'target_r': 2.0}",131,1.2,86,1.28,1.2
+"range_break|US500.cash|or_min=15,nr_only=True,target_r=100.0",range_break,US500.cash,"{'or_min': 15, 'nr_only': True, 'target_r': 100.0}",131,1.35,86,1.23,1.23
+"range_break|US500.cash|or_min=15,nr_only=False,target_r=2.0",range_break,US500.cash,"{'or_min': 15, 'nr_only': False, 'target_r': 2.0}",845,0.96,621,0.93,0.93
+"range_break|US500.cash|or_min=15,nr_only=False,target_r=100.0",range_break,US500.cash,"{'or_min': 15, 'nr_only': False, 'target_r': 100.0}",845,1.07,621,0.88,0.88
+"range_break|US500.cash|or_min=30,nr_only=True,target_r=2.0",range_break,US500.cash,"{'or_min': 30, 'nr_only': True, 'target_r': 2.0}",120,1.27,75,1.56,1.27
+"range_break|US500.cash|or_min=30,nr_only=True,target_r=100.0",range_break,US500.cash,"{'or_min': 30, 'nr_only': True, 'target_r': 100.0}",120,1.27,75,1.48,1.27
+"range_break|US500.cash|or_min=30,nr_only=False,target_r=2.0",range_break,US500.cash,"{'or_min': 30, 'nr_only': False, 'target_r': 2.0}",767,1.04,554,0.96,0.96
+"range_break|US500.cash|or_min=30,nr_only=False,target_r=100.0",range_break,US500.cash,"{'or_min': 30, 'nr_only': False, 'target_r': 100.0}",767,1.13,554,0.98,0.98
+"overnight|US500.cash|trend=False,stop_atr=1.0",overnight,US500.cash,"{'trend': False, 'stop_atr': 1.0}",539,0.92,385,1.35,0.92
+"overnight|US500.cash|trend=False,stop_atr=2.0",overnight,US500.cash,"{'trend': False, 'stop_atr': 2.0}",539,0.87,385,1.19,0.87
+"overnight|US500.cash|trend=True,stop_atr=1.0",overnight,US500.cash,"{'trend': True, 'stop_atr': 1.0}",280,0.86,292,1.49,0.86
+"overnight|US500.cash|trend=True,stop_atr=2.0",overnight,US500.cash,"{'trend': True, 'stop_atr': 2.0}",280,0.81,292,1.36,0.81
+"last_hour|US500.cash|thr_atr=0.0,stop_atr=0.3",last_hour,US500.cash,"{'thr_atr': 0.0, 'stop_atr': 0.3}",513,0.77,371,0.98,0.77
+"last_hour|US500.cash|thr_atr=0.0,stop_atr=0.6",last_hour,US500.cash,"{'thr_atr': 0.0, 'stop_atr': 0.6}",513,0.74,371,0.96,0.74
+"last_hour|US500.cash|thr_atr=0.1,stop_atr=0.3",last_hour,US500.cash,"{'thr_atr': 0.1, 'stop_atr': 0.3}",401,0.84,276,0.87,0.84
+"last_hour|US500.cash|thr_atr=0.1,stop_atr=0.6",last_hour,US500.cash,"{'thr_atr': 0.1, 'stop_atr': 0.6}",401,0.8,276,0.86,0.8
+"donchian|US500.cash|n=20,long_only=True,hold_days=5",donchian,US500.cash,"{'n': 20, 'long_only': True, 'hold_days': 5}",100,1.7,91,1.16,1.16
+"donchian|US500.cash|n=20,long_only=True,hold_days=15",donchian,US500.cash,"{'n': 20, 'long_only': True, 'hold_days': 15}",100,1.52,91,1.24,1.24
+"donchian|US500.cash|n=20,long_only=False,hold_days=5",donchian,US500.cash,"{'n': 20, 'long_only': False, 'hold_days': 5}",164,1.26,117,1.03,1.03
+"donchian|US500.cash|n=20,long_only=False,hold_days=15",donchian,US500.cash,"{'n': 20, 'long_only': False, 'hold_days': 15}",164,1.04,117,0.99,0.99
+"donchian|US500.cash|n=55,long_only=True,hold_days=5",donchian,US500.cash,"{'n': 55, 'long_only': True, 'hold_days': 5}",46,1.36,77,1.16,0.0
+"donchian|US500.cash|n=55,long_only=True,hold_days=15",donchian,US500.cash,"{'n': 55, 'long_only': True, 'hold_days': 15}",46,0.95,77,1.33,0.0
+"donchian|US500.cash|n=55,long_only=False,hold_days=5",donchian,US500.cash,"{'n': 55, 'long_only': False, 'hold_days': 5}",73,0.91,87,1.06,0.91
+"donchian|US500.cash|n=55,long_only=False,hold_days=15",donchian,US500.cash,"{'n': 55, 'long_only': False, 'hold_days': 15}",73,0.62,87,1.14,0.62
+fvg|US500.cash|bias=vwap,fvg,US500.cash,{'bias': 'vwap'},358,1.0,240,1.03,1.0
+fvg|US500.cash|bias=none,fvg,US500.cash,{'bias': 'none'},387,1.02,252,1.03,1.02
+orb5|US500.cash|,orb5,US500.cash,{},538,1.09,384,0.71,0.71
+noise|US500.cash|,noise,US500.cash,{},448,1.18,318,1.16,1.16
+mr|US500.cash|,mr,US500.cash,{},10,1.8,29,1.28,0.0
+"pdhl_break|XAUUSD|wend_min=120,stop_atr=0.25,target_r=2.0",pdhl_break,XAUUSD,"{'wend_min': 120, 'stop_atr': 0.25, 'target_r': 2.0}",219,0.85,124,0.76,0.76
+"pdhl_break|XAUUSD|wend_min=120,stop_atr=0.25,target_r=100.0",pdhl_break,XAUUSD,"{'wend_min': 120, 'stop_atr': 0.25, 'target_r': 100.0}",219,0.89,124,0.83,0.83
+"pdhl_break|XAUUSD|wend_min=120,stop_atr=0.5,target_r=2.0",pdhl_break,XAUUSD,"{'wend_min': 120, 'stop_atr': 0.5, 'target_r': 2.0}",219,0.97,124,0.83,0.83
+"pdhl_break|XAUUSD|wend_min=120,stop_atr=0.5,target_r=100.0",pdhl_break,XAUUSD,"{'wend_min': 120, 'stop_atr': 0.5, 'target_r': 100.0}",219,0.96,124,0.86,0.86
+"pdhl_break|XAUUSD|wend_min=330,stop_atr=0.25,target_r=2.0",pdhl_break,XAUUSD,"{'wend_min': 330, 'stop_atr': 0.25, 'target_r': 2.0}",282,0.92,158,0.77,0.77
+"pdhl_break|XAUUSD|wend_min=330,stop_atr=0.25,target_r=100.0",pdhl_break,XAUUSD,"{'wend_min': 330, 'stop_atr': 0.25, 'target_r': 100.0}",282,0.98,158,0.86,0.86
+"pdhl_break|XAUUSD|wend_min=330,stop_atr=0.5,target_r=2.0",pdhl_break,XAUUSD,"{'wend_min': 330, 'stop_atr': 0.5, 'target_r': 2.0}",282,0.99,158,0.86,0.86
+"pdhl_break|XAUUSD|wend_min=330,stop_atr=0.5,target_r=100.0",pdhl_break,XAUUSD,"{'wend_min': 330, 'stop_atr': 0.5, 'target_r': 100.0}",282,0.99,158,0.89,0.89
+"pdhl_sweep|XAUUSD|wend_min=120,buf_atr=0.02,target_r=2.0",pdhl_sweep,XAUUSD,"{'wend_min': 120, 'buf_atr': 0.02, 'target_r': 2.0}",228,0.91,128,0.8,0.8
+"pdhl_sweep|XAUUSD|wend_min=120,buf_atr=0.02,target_r=100.0",pdhl_sweep,XAUUSD,"{'wend_min': 120, 'buf_atr': 0.02, 'target_r': 100.0}",228,0.77,128,0.57,0.57
+"pdhl_sweep|XAUUSD|wend_min=120,buf_atr=0.1,target_r=2.0",pdhl_sweep,XAUUSD,"{'wend_min': 120, 'buf_atr': 0.1, 'target_r': 2.0}",228,0.78,128,0.91,0.78
+"pdhl_sweep|XAUUSD|wend_min=120,buf_atr=0.1,target_r=100.0",pdhl_sweep,XAUUSD,"{'wend_min': 120, 'buf_atr': 0.1, 'target_r': 100.0}",228,0.75,128,0.83,0.75
+"pdhl_sweep|XAUUSD|wend_min=330,buf_atr=0.02,target_r=2.0",pdhl_sweep,XAUUSD,"{'wend_min': 330, 'buf_atr': 0.02, 'target_r': 2.0}",291,0.88,167,0.83,0.83
+"pdhl_sweep|XAUUSD|wend_min=330,buf_atr=0.02,target_r=100.0",pdhl_sweep,XAUUSD,"{'wend_min': 330, 'buf_atr': 0.02, 'target_r': 100.0}",291,0.77,167,0.63,0.63
+"pdhl_sweep|XAUUSD|wend_min=330,buf_atr=0.1,target_r=2.0",pdhl_sweep,XAUUSD,"{'wend_min': 330, 'buf_atr': 0.1, 'target_r': 2.0}",291,0.8,167,0.85,0.8
+"pdhl_sweep|XAUUSD|wend_min=330,buf_atr=0.1,target_r=100.0",pdhl_sweep,XAUUSD,"{'wend_min': 330, 'buf_atr': 0.1, 'target_r': 100.0}",291,0.77,167,0.81,0.77
+"vwap_pullback|XAUUSD|wend_min=120,stop_atr=0.2,target_r=1.5",vwap_pullback,XAUUSD,"{'wend_min': 120, 'stop_atr': 0.2, 'target_r': 1.5}",900,0.89,585,0.82,0.82
+"vwap_pullback|XAUUSD|wend_min=120,stop_atr=0.2,target_r=3.0",vwap_pullback,XAUUSD,"{'wend_min': 120, 'stop_atr': 0.2, 'target_r': 3.0}",900,0.95,585,0.85,0.85
+"vwap_pullback|XAUUSD|wend_min=120,stop_atr=0.4,target_r=1.5",vwap_pullback,XAUUSD,"{'wend_min': 120, 'stop_atr': 0.4, 'target_r': 1.5}",900,0.89,585,0.8,0.8
+"vwap_pullback|XAUUSD|wend_min=120,stop_atr=0.4,target_r=3.0",vwap_pullback,XAUUSD,"{'wend_min': 120, 'stop_atr': 0.4, 'target_r': 3.0}",900,0.86,585,0.8,0.8
+"vwap_pullback|XAUUSD|wend_min=330,stop_atr=0.2,target_r=1.5",vwap_pullback,XAUUSD,"{'wend_min': 330, 'stop_atr': 0.2, 'target_r': 1.5}",1072,0.91,681,0.86,0.86
+"vwap_pullback|XAUUSD|wend_min=330,stop_atr=0.2,target_r=3.0",vwap_pullback,XAUUSD,"{'wend_min': 330, 'stop_atr': 0.2, 'target_r': 3.0}",1072,0.96,681,0.88,0.88
+"vwap_pullback|XAUUSD|wend_min=330,stop_atr=0.4,target_r=1.5",vwap_pullback,XAUUSD,"{'wend_min': 330, 'stop_atr': 0.4, 'target_r': 1.5}",1072,0.91,681,0.82,0.82
+"vwap_pullback|XAUUSD|wend_min=330,stop_atr=0.4,target_r=3.0",vwap_pullback,XAUUSD,"{'wend_min': 330, 'stop_atr': 0.4, 'target_r': 3.0}",1072,0.89,681,0.82,0.82
+"gap|XAUUSD|mode=fade,lo=0.05,k=0.5",gap,XAUUSD,"{'mode': 'fade', 'lo': 0.05, 'k': 0.5}",273,0.68,164,0.86,0.68
+"gap|XAUUSD|mode=fade,lo=0.05,k=1.0",gap,XAUUSD,"{'mode': 'fade', 'lo': 0.05, 'k': 1.0}",273,0.75,164,0.69,0.69
+"gap|XAUUSD|mode=fade,lo=0.3,k=0.5",gap,XAUUSD,"{'mode': 'fade', 'lo': 0.3, 'k': 0.5}",0,0.0,0,0.0,0.0
+"gap|XAUUSD|mode=fade,lo=0.3,k=1.0",gap,XAUUSD,"{'mode': 'fade', 'lo': 0.3, 'k': 1.0}",0,0.0,0,0.0,0.0
+"gap|XAUUSD|mode=go,lo=0.05,k=0.5",gap,XAUUSD,"{'mode': 'go', 'lo': 0.05, 'k': 0.5}",273,0.9,164,0.93,0.9
+"gap|XAUUSD|mode=go,lo=0.05,k=1.0",gap,XAUUSD,"{'mode': 'go', 'lo': 0.05, 'k': 1.0}",273,0.95,164,1.17,0.95
+"gap|XAUUSD|mode=go,lo=0.3,k=0.5",gap,XAUUSD,"{'mode': 'go', 'lo': 0.3, 'k': 0.5}",0,0.0,0,0.0,0.0
+"gap|XAUUSD|mode=go,lo=0.3,k=1.0",gap,XAUUSD,"{'mode': 'go', 'lo': 0.3, 'k': 1.0}",0,0.0,0,0.0,0.0
+"range_break|XAUUSD|or_min=15,nr_only=True,target_r=2.0",range_break,XAUUSD,"{'or_min': 15, 'nr_only': True, 'target_r': 2.0}",128,1.08,79,1.34,1.08
+"range_break|XAUUSD|or_min=15,nr_only=True,target_r=100.0",range_break,XAUUSD,"{'or_min': 15, 'nr_only': True, 'target_r': 100.0}",128,1.33,79,1.73,1.33
+"range_break|XAUUSD|or_min=15,nr_only=False,target_r=2.0",range_break,XAUUSD,"{'or_min': 15, 'nr_only': False, 'target_r': 2.0}",927,0.95,593,0.9,0.9
+"range_break|XAUUSD|or_min=15,nr_only=False,target_r=100.0",range_break,XAUUSD,"{'or_min': 15, 'nr_only': False, 'target_r': 100.0}",927,1.06,593,0.99,0.99
+"range_break|XAUUSD|or_min=30,nr_only=True,target_r=2.0",range_break,XAUUSD,"{'or_min': 30, 'nr_only': True, 'target_r': 2.0}",116,1.08,71,1.32,1.08
+"range_break|XAUUSD|or_min=30,nr_only=True,target_r=100.0",range_break,XAUUSD,"{'or_min': 30, 'nr_only': True, 'target_r': 100.0}",116,1.32,71,1.43,1.32
+"range_break|XAUUSD|or_min=30,nr_only=False,target_r=2.0",range_break,XAUUSD,"{'or_min': 30, 'nr_only': False, 'target_r': 2.0}",797,1.03,525,0.95,0.95
+"range_break|XAUUSD|or_min=30,nr_only=False,target_r=100.0",range_break,XAUUSD,"{'or_min': 30, 'nr_only': False, 'target_r': 100.0}",797,1.14,525,0.94,0.94
+"overnight|XAUUSD|trend=False,stop_atr=1.0",overnight,XAUUSD,"{'trend': False, 'stop_atr': 1.0}",615,1.05,386,1.6,1.05
+"overnight|XAUUSD|trend=False,stop_atr=2.0",overnight,XAUUSD,"{'trend': False, 'stop_atr': 2.0}",615,0.96,386,1.51,0.96
+"overnight|XAUUSD|trend=True,stop_atr=1.0",overnight,XAUUSD,"{'trend': True, 'stop_atr': 1.0}",298,0.96,315,1.45,0.96
+"overnight|XAUUSD|trend=True,stop_atr=2.0",overnight,XAUUSD,"{'trend': True, 'stop_atr': 2.0}",298,0.88,315,1.37,0.88
+"last_hour|XAUUSD|thr_atr=0.0,stop_atr=0.3",last_hour,XAUUSD,"{'thr_atr': 0.0, 'stop_atr': 0.3}",584,0.78,373,0.7,0.7
+"last_hour|XAUUSD|thr_atr=0.0,stop_atr=0.6",last_hour,XAUUSD,"{'thr_atr': 0.0, 'stop_atr': 0.6}",584,0.77,373,0.7,0.7
+"last_hour|XAUUSD|thr_atr=0.1,stop_atr=0.3",last_hour,XAUUSD,"{'thr_atr': 0.1, 'stop_atr': 0.3}",468,0.78,327,0.7,0.7
+"last_hour|XAUUSD|thr_atr=0.1,stop_atr=0.6",last_hour,XAUUSD,"{'thr_atr': 0.1, 'stop_atr': 0.6}",468,0.77,327,0.7,0.7
+"donchian|XAUUSD|n=20,long_only=True,hold_days=5",donchian,XAUUSD,"{'n': 20, 'long_only': True, 'hold_days': 5}",82,1.0,78,1.84,1.0
+"donchian|XAUUSD|n=20,long_only=True,hold_days=15",donchian,XAUUSD,"{'n': 20, 'long_only': True, 'hold_days': 15}",82,0.9,78,1.63,0.9
+"donchian|XAUUSD|n=20,long_only=False,hold_days=5",donchian,XAUUSD,"{'n': 20, 'long_only': False, 'hold_days': 5}",148,1.08,90,1.3,1.08
+"donchian|XAUUSD|n=20,long_only=False,hold_days=15",donchian,XAUUSD,"{'n': 20, 'long_only': False, 'hold_days': 15}",148,0.66,90,1.2,0.66
+"donchian|XAUUSD|n=55,long_only=True,hold_days=5",donchian,XAUUSD,"{'n': 55, 'long_only': True, 'hold_days': 5}",50,1.04,70,1.92,0.0
+"donchian|XAUUSD|n=55,long_only=True,hold_days=15",donchian,XAUUSD,"{'n': 55, 'long_only': True, 'hold_days': 15}",50,1.17,70,1.73,0.0
+"donchian|XAUUSD|n=55,long_only=False,hold_days=5",donchian,XAUUSD,"{'n': 55, 'long_only': False, 'hold_days': 5}",85,0.99,70,1.92,0.99
+"donchian|XAUUSD|n=55,long_only=False,hold_days=15",donchian,XAUUSD,"{'n': 55, 'long_only': False, 'hold_days': 15}",85,0.69,70,1.73,0.69
+fvg|XAUUSD|bias=vwap,fvg,XAUUSD,{'bias': 'vwap'},296,1.07,215,1.14,1.07
+fvg|XAUUSD|bias=none,fvg,XAUUSD,{'bias': 'none'},334,1.01,246,1.13,1.01
+orb5|XAUUSD|,orb5,XAUUSD,{},613,0.84,385,0.89,0.84
+"pdhl_break|GER40.cash|wend_min=120,stop_atr=0.25,target_r=2.0",pdhl_break,GER40.cash,"{'wend_min': 120, 'stop_atr': 0.25, 'target_r': 2.0}",224,0.94,147,0.95,0.94
+"pdhl_break|GER40.cash|wend_min=120,stop_atr=0.25,target_r=100.0",pdhl_break,GER40.cash,"{'wend_min': 120, 'stop_atr': 0.25, 'target_r': 100.0}",224,0.95,147,1.12,0.95
+"pdhl_break|GER40.cash|wend_min=120,stop_atr=0.5,target_r=2.0",pdhl_break,GER40.cash,"{'wend_min': 120, 'stop_atr': 0.5, 'target_r': 2.0}",224,0.9,147,1.19,0.9
+"pdhl_break|GER40.cash|wend_min=120,stop_atr=0.5,target_r=100.0",pdhl_break,GER40.cash,"{'wend_min': 120, 'stop_atr': 0.5, 'target_r': 100.0}",224,0.93,147,1.26,0.93
+"pdhl_break|GER40.cash|wend_min=330,stop_atr=0.25,target_r=2.0",pdhl_break,GER40.cash,"{'wend_min': 330, 'stop_atr': 0.25, 'target_r': 2.0}",322,0.93,207,0.98,0.93
+"pdhl_break|GER40.cash|wend_min=330,stop_atr=0.25,target_r=100.0",pdhl_break,GER40.cash,"{'wend_min': 330, 'stop_atr': 0.25, 'target_r': 100.0}",322,0.94,207,1.07,0.94
+"pdhl_break|GER40.cash|wend_min=330,stop_atr=0.5,target_r=2.0",pdhl_break,GER40.cash,"{'wend_min': 330, 'stop_atr': 0.5, 'target_r': 2.0}",322,0.94,207,1.08,0.94
+"pdhl_break|GER40.cash|wend_min=330,stop_atr=0.5,target_r=100.0",pdhl_break,GER40.cash,"{'wend_min': 330, 'stop_atr': 0.5, 'target_r': 100.0}",322,0.96,207,1.13,0.96
+"pdhl_sweep|GER40.cash|wend_min=120,buf_atr=0.02,target_r=2.0",pdhl_sweep,GER40.cash,"{'wend_min': 120, 'buf_atr': 0.02, 'target_r': 2.0}",259,0.76,156,0.67,0.67
+"pdhl_sweep|GER40.cash|wend_min=120,buf_atr=0.02,target_r=100.0",pdhl_sweep,GER40.cash,"{'wend_min': 120, 'buf_atr': 0.02, 'target_r': 100.0}",259,1.04,156,0.78,0.78
+"pdhl_sweep|GER40.cash|wend_min=120,buf_atr=0.1,target_r=2.0",pdhl_sweep,GER40.cash,"{'wend_min': 120, 'buf_atr': 0.1, 'target_r': 2.0}",259,0.95,156,0.67,0.67
+"pdhl_sweep|GER40.cash|wend_min=120,buf_atr=0.1,target_r=100.0",pdhl_sweep,GER40.cash,"{'wend_min': 120, 'buf_atr': 0.1, 'target_r': 100.0}",259,0.99,156,0.73,0.73
+"pdhl_sweep|GER40.cash|wend_min=330,buf_atr=0.02,target_r=2.0",pdhl_sweep,GER40.cash,"{'wend_min': 330, 'buf_atr': 0.02, 'target_r': 2.0}",341,0.81,212,0.82,0.81
+"pdhl_sweep|GER40.cash|wend_min=330,buf_atr=0.02,target_r=100.0",pdhl_sweep,GER40.cash,"{'wend_min': 330, 'buf_atr': 0.02, 'target_r': 100.0}",341,0.9,212,1.05,0.9
+"pdhl_sweep|GER40.cash|wend_min=330,buf_atr=0.1,target_r=2.0",pdhl_sweep,GER40.cash,"{'wend_min': 330, 'buf_atr': 0.1, 'target_r': 2.0}",341,0.91,212,0.8,0.8
+"pdhl_sweep|GER40.cash|wend_min=330,buf_atr=0.1,target_r=100.0",pdhl_sweep,GER40.cash,"{'wend_min': 330, 'buf_atr': 0.1, 'target_r': 100.0}",341,0.88,212,0.89,0.88
+"vwap_pullback|GER40.cash|wend_min=120,stop_atr=0.2,target_r=1.5",vwap_pullback,GER40.cash,"{'wend_min': 120, 'stop_atr': 0.2, 'target_r': 1.5}",625,0.92,529,0.96,0.92
+"vwap_pullback|GER40.cash|wend_min=120,stop_atr=0.2,target_r=3.0",vwap_pullback,GER40.cash,"{'wend_min': 120, 'stop_atr': 0.2, 'target_r': 3.0}",625,0.84,529,0.94,0.84
+"vwap_pullback|GER40.cash|wend_min=120,stop_atr=0.4,target_r=1.5",vwap_pullback,GER40.cash,"{'wend_min': 120, 'stop_atr': 0.4, 'target_r': 1.5}",625,0.78,529,0.94,0.78
+"vwap_pullback|GER40.cash|wend_min=120,stop_atr=0.4,target_r=3.0",vwap_pullback,GER40.cash,"{'wend_min': 120, 'stop_atr': 0.4, 'target_r': 3.0}",625,0.81,529,1.0,0.81
+"vwap_pullback|GER40.cash|wend_min=330,stop_atr=0.2,target_r=1.5",vwap_pullback,GER40.cash,"{'wend_min': 330, 'stop_atr': 0.2, 'target_r': 1.5}",797,0.92,674,1.05,0.92
+"vwap_pullback|GER40.cash|wend_min=330,stop_atr=0.2,target_r=3.0",vwap_pullback,GER40.cash,"{'wend_min': 330, 'stop_atr': 0.2, 'target_r': 3.0}",797,0.86,674,1.06,0.86
+"vwap_pullback|GER40.cash|wend_min=330,stop_atr=0.4,target_r=1.5",vwap_pullback,GER40.cash,"{'wend_min': 330, 'stop_atr': 0.4, 'target_r': 1.5}",797,0.82,674,1.01,0.82
+"vwap_pullback|GER40.cash|wend_min=330,stop_atr=0.4,target_r=3.0",vwap_pullback,GER40.cash,"{'wend_min': 330, 'stop_atr': 0.4, 'target_r': 3.0}",797,0.85,674,1.03,0.85
+"gap|GER40.cash|mode=fade,lo=0.05,k=0.5",gap,GER40.cash,"{'mode': 'fade', 'lo': 0.05, 'k': 0.5}",334,0.54,181,0.79,0.54
+"gap|GER40.cash|mode=fade,lo=0.05,k=1.0",gap,GER40.cash,"{'mode': 'fade', 'lo': 0.05, 'k': 1.0}",334,0.6,181,0.82,0.6
+"gap|GER40.cash|mode=fade,lo=0.3,k=0.5",gap,GER40.cash,"{'mode': 'fade', 'lo': 0.3, 'k': 0.5}",0,0.0,0,0.0,0.0
+"gap|GER40.cash|mode=fade,lo=0.3,k=1.0",gap,GER40.cash,"{'mode': 'fade', 'lo': 0.3, 'k': 1.0}",0,0.0,0,0.0,0.0
+"gap|GER40.cash|mode=go,lo=0.05,k=0.5",gap,GER40.cash,"{'mode': 'go', 'lo': 0.05, 'k': 0.5}",334,0.73,181,1.01,0.73
+"gap|GER40.cash|mode=go,lo=0.05,k=1.0",gap,GER40.cash,"{'mode': 'go', 'lo': 0.05, 'k': 1.0}",334,0.98,181,1.0,0.98
+"gap|GER40.cash|mode=go,lo=0.3,k=0.5",gap,GER40.cash,"{'mode': 'go', 'lo': 0.3, 'k': 0.5}",0,0.0,0,0.0,0.0
+"gap|GER40.cash|mode=go,lo=0.3,k=1.0",gap,GER40.cash,"{'mode': 'go', 'lo': 0.3, 'k': 1.0}",0,0.0,0,0.0,0.0
+"range_break|GER40.cash|or_min=15,nr_only=True,target_r=2.0",range_break,GER40.cash,"{'or_min': 15, 'nr_only': True, 'target_r': 2.0}",134,0.56,81,0.99,0.56
+"range_break|GER40.cash|or_min=15,nr_only=True,target_r=100.0",range_break,GER40.cash,"{'or_min': 15, 'nr_only': True, 'target_r': 100.0}",134,0.64,81,0.73,0.64
+"range_break|GER40.cash|or_min=15,nr_only=False,target_r=2.0",range_break,GER40.cash,"{'or_min': 15, 'nr_only': False, 'target_r': 2.0}",720,1.02,604,1.08,1.02
+"range_break|GER40.cash|or_min=15,nr_only=False,target_r=100.0",range_break,GER40.cash,"{'or_min': 15, 'nr_only': False, 'target_r': 100.0}",720,1.18,604,1.15,1.15
+"range_break|GER40.cash|or_min=30,nr_only=True,target_r=2.0",range_break,GER40.cash,"{'or_min': 30, 'nr_only': True, 'target_r': 2.0}",126,0.52,72,1.29,0.52
+"range_break|GER40.cash|or_min=30,nr_only=True,target_r=100.0",range_break,GER40.cash,"{'or_min': 30, 'nr_only': True, 'target_r': 100.0}",126,0.63,72,0.96,0.63
+"range_break|GER40.cash|or_min=30,nr_only=False,target_r=2.0",range_break,GER40.cash,"{'or_min': 30, 'nr_only': False, 'target_r': 2.0}",661,0.98,557,1.11,0.98
+"range_break|GER40.cash|or_min=30,nr_only=False,target_r=100.0",range_break,GER40.cash,"{'or_min': 30, 'nr_only': False, 'target_r': 100.0}",661,1.1,557,1.23,1.1
+"overnight|GER40.cash|trend=False,stop_atr=1.0",overnight,GER40.cash,"{'trend': False, 'stop_atr': 1.0}",659,0.94,379,1.31,0.94
+"overnight|GER40.cash|trend=False,stop_atr=2.0",overnight,GER40.cash,"{'trend': False, 'stop_atr': 2.0}",659,0.93,379,1.2,0.93
+"overnight|GER40.cash|trend=True,stop_atr=1.0",overnight,GER40.cash,"{'trend': True, 'stop_atr': 1.0}",306,0.94,316,1.22,0.94
+"overnight|GER40.cash|trend=True,stop_atr=2.0",overnight,GER40.cash,"{'trend': True, 'stop_atr': 2.0}",306,0.92,316,1.15,0.92
+"last_hour|GER40.cash|thr_atr=0.0,stop_atr=0.3",last_hour,GER40.cash,"{'thr_atr': 0.0, 'stop_atr': 0.3}",460,0.6,378,0.78,0.6
+"last_hour|GER40.cash|thr_atr=0.0,stop_atr=0.6",last_hour,GER40.cash,"{'thr_atr': 0.0, 'stop_atr': 0.6}",460,0.61,378,0.8,0.61
+"last_hour|GER40.cash|thr_atr=0.1,stop_atr=0.3",last_hour,GER40.cash,"{'thr_atr': 0.1, 'stop_atr': 0.3}",359,0.57,299,0.85,0.57
+"last_hour|GER40.cash|thr_atr=0.1,stop_atr=0.6",last_hour,GER40.cash,"{'thr_atr': 0.1, 'stop_atr': 0.6}",359,0.58,299,0.87,0.58
+"donchian|GER40.cash|n=20,long_only=True,hold_days=5",donchian,GER40.cash,"{'n': 20, 'long_only': True, 'hold_days': 5}",98,1.58,86,1.48,1.48
+"donchian|GER40.cash|n=20,long_only=True,hold_days=15",donchian,GER40.cash,"{'n': 20, 'long_only': True, 'hold_days': 15}",98,1.42,86,1.6,1.42
+"donchian|GER40.cash|n=20,long_only=False,hold_days=5",donchian,GER40.cash,"{'n': 20, 'long_only': False, 'hold_days': 5}",164,1.07,108,1.26,1.07
+"donchian|GER40.cash|n=20,long_only=False,hold_days=15",donchian,GER40.cash,"{'n': 20, 'long_only': False, 'hold_days': 15}",164,0.88,108,1.07,0.88
+"donchian|GER40.cash|n=55,long_only=True,hold_days=5",donchian,GER40.cash,"{'n': 55, 'long_only': True, 'hold_days': 5}",57,1.64,76,1.36,0.0
+"donchian|GER40.cash|n=55,long_only=True,hold_days=15",donchian,GER40.cash,"{'n': 55, 'long_only': True, 'hold_days': 15}",57,1.31,76,1.65,0.0
+"donchian|GER40.cash|n=55,long_only=False,hold_days=5",donchian,GER40.cash,"{'n': 55, 'long_only': False, 'hold_days': 5}",91,1.13,81,1.22,1.13
+"donchian|GER40.cash|n=55,long_only=False,hold_days=15",donchian,GER40.cash,"{'n': 55, 'long_only': False, 'hold_days': 15}",91,0.81,81,1.44,0.81
+fvg|GER40.cash|bias=vwap,fvg,GER40.cash,{'bias': 'vwap'},308,1.0,218,1.2,1.0
+fvg|GER40.cash|bias=none,fvg,GER40.cash,{'bias': 'none'},353,0.94,239,1.25,0.94
+orb5|GER40.cash|,orb5,GER40.cash,{},661,0.98,379,0.92,0.92

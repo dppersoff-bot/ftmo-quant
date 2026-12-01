@@ -1,0 +1,11 @@
+InpSlots=ibs:FRA40.cash:L:th=0.2,ma=0:2.00;ibs:US100.cash:L:th=0.2,ma=0:2.00;ibs:US30.cash:L:th=0.2,ma=0:2.00;ibs:USOIL.cash:L:th=0.2,ma=0:2.00
+InpTargetPct=10.0
+InpMaxOpen=2
+InpRiskScale=1.0
+InpPush=true
+InpDayLossSlots=1
+InpTotalLossSlots=2
+InpInitialBalance=10000
+InpTG_On=true
+InpTG_Token=
+InpTG_Chat=

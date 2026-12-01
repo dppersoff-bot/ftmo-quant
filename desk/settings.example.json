@@ -1,0 +1,26 @@
+{
+  "live_set": "mql5/FTMO_Quant_Desk_EQUILIBRE.set",
+  "telegram_token": "",
+  "telegram_chat": "",
+  "promote_margin_pts": 5,
+  "magic": 26113000,
+  "phase_target_pct": 10.0,
+  "periods": {
+    "DEV": [
+      "2018-01-01",
+      "2023-12-31"
+    ],
+    "VALID": [
+      "2024-01-01",
+      "2025-06-30"
+    ],
+    "LOCKED": [
+      "2025-07-01",
+      "2026-12-31"
+    ],
+    "TEST": [
+      "2024-01-01",
+      "2026-12-31"
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+cfg,fam,sym,side,central,dev_n,dev_PF,dev_totR,val_n,val_PF,val_totR,lock_n,lock_PF,lock_totR,rec_n,rec_PF,rec_totR
+"ibs|FRA40.cash|L|th=0.2,ma=0",ibs,FRA40.cash,L,True,199,2.11,21.5,49,2.26,4.3,54,1.59,4.6,29,1.96,3.4
+"ibs|US100.cash|L|th=0.2,ma=0",ibs,US100.cash,L,True,224,1.41,10.4,49,1.15,1.1,40,1.71,2.9,19,0.84,-0.5
+"ibs|US30.cash|L|th=0.2,ma=0",ibs,US30.cash,L,True,170,1.28,5.9,46,1.37,2.5,48,2.33,6.3,22,1.71,1.8
+"ibs|USOIL.cash|L|th=0.2,ma=0",ibs,USOIL.cash,L,True,103,1.39,4.3,52,1.25,1.6,44,1.26,1.3,18,0.9,-0.3

@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+.claude/
+# market data exported from MT5 (not redistributed)
+data/*.parquet
+data/D1/*.parquet
+# large or local results
+results/*.parquet
+results/*_log.txt
+results/*_err.txt
+results/scout_cache.json
+results/backup_charts_*/
+results/*.ini
+# secrets and local messages
+desk/settings.json
+msg.txt
